@@ -13,7 +13,7 @@
 文档：
 https://github.com/YDNh22844/ai-reference-checklist
 
-用坏了别来找作者，它只给判断，不兜底。
+它只提供判断参考，是否适用请结合你自己的设定评估。
 ```
 
 ## 长版
@@ -40,7 +40,7 @@ https://github.com/YDNh22844/ai-reference-checklist
 换嘴不是绕过审核。
 
 它不是框架，框架能装东西，这份清单只能提醒你别丢东西。
-也不是保险，用坏了别来找作者。
+也不是万能保障，是否适用请结合你自己的设定评估。
 
 https://github.com/YDNh22844/ai-reference-checklist
 ```
